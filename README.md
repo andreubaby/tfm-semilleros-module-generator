@@ -1,1 +1,0 @@
-# tfm-semilleros-module-generator
