@@ -1,0 +1,20 @@
+# Módulo: {{name}}
+
+**Slug:** `{{slug}}`
+**Entidad:** `{{entity}}`
+**Tabla:** `{{table}}`
+
+## Descripción
+{{description}}
+
+## Archivos generados
+- Migration: `database/migrations/{{migration_file}}`
+- Model: `app/Models/{{entity}}.php`
+
+## Campos
+{{fields_md}}
+
+## Cómo integrar en tu Laravel (manual)
+1. Copia `database/migrations/*` a tu proyecto destino y ejecuta `php artisan migrate`.
+2. Copia `app/Models/*` a tu proyecto destino.
+3. (Siguiente hito) Controller, Requests, Seeds y Tests.
